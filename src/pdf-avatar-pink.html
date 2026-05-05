@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avatar Pink PDF</title>
+    <style>
+        @font-face {
+            font-family: 'Anomalia 1.0 AAA';
+            src: url('fonts/anomalia-demibold-aaa-webfont.eot');
+            src: url('fonts/anomalia-demibold-aaa-webfont.eot?#iefix') format('embedded-opentype'),
+            url('fonts/anomalia-demibold-aaa-webfont.woff') format('woff'),
+            url('fonts/anomalia-demibold-aaa-webfont.ttf') format('truetype'),
+            url('fonts/anomalia-demibold-aaa-webfont.svg#alefbold') format('svg');
+            font-weight: 600;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Almoni Neue DL AAA';
+            src: url('fonts/AlmoniNeueDL40AAA-Regular.eot');
+            src: url('fonts/AlmoniNeueDL40AAA-Regular.eot?#iefix') format('embedded-opentype'),
+            url('fonts/AlmoniNeueDL40AAA-Regular.woff2') format('woff2'),
+            url('fonts/AlmoniNeueDL40AAA-Regular.woff') format('woff'),
+            url('fonts/AlmoniNeueDL40AAA-Regular.ttf') format('truetype'),
+            url('fonts/AlmoniNeueDL40AAA-Regular.svg#AlmoniNeueDL4.0AAA-Regular') format('svg');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        body {
+            margin: 0;
+            background: #FFF6ED;
+            direction: rtl;
+            font: 18px/1 'Almoni Neue DL AAA', Arial, sans-serif;
+        }
+        .wrapper{
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+        h1{
+            position: absolute;
+            right: 38px;
+            top: 43px;
+            font: 600 60px/1 'Anomalia 1.0 AAA', Arial, sans-serif;
+            margin: 0;
+            z-index: 20;
+        }
+        .avatar-image {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translate(-24%, -50%);
+            z-index: 10;
+        }
+        .avatar-image img{
+            height: 97vh;
+            width: 70vw;
+            object-fit: contain;
+        }
+        .red .avatar-image {transform: translate(-24%, -50%);}
+        .red .avatar-image img{
+            width: 70vw;
+            height: 97vh;
+            object-fit: contain;
+        }
+        .blue .avatar-image {transform: translate(-16%, -51%);}
+        .blue .avatar-image img{
+            width: 56.5vw;
+            height: 59vh;
+        }
+        .green .avatar-image {transform: translate(-34.5%, -50%);}
+        .green .avatar-image img{
+            width: 71vw;
+            height: 59vh;
+        }
+        .orange .avatar-image {transform: translate(-17%, -50%);}
+        .orange .avatar-image img{
+            width: 65.1vw;
+            height: 90.5vh;
+        }
+        .yellow .avatar-image {transform: translate(-18.3%, -48%);}
+        .yellow .avatar-image img{
+            width: 60vw;
+            height: 71.5vh;
+        }
+        .pink .avatar-image {transform: translate(-23.5%, -51%);}
+        .pink .avatar-image img{
+            width: 70vw;
+            height: 77vh;
+        }
+        .avatar-halo {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 145vw;
+            height: 200vh;
+            transform: translate(-37%, -50%);
+            object-fit: contain;
+        }
+        .red .avatar-halo {
+            width: 145vw;
+            height: 200vh;
+            transform: translate(-37%, -50%);
+        }
+        .blue .avatar-halo {
+            width: 145vw;
+            height: 107vh;
+            transform: translate(-36.7%, -50%);
+        }
+        .green .avatar-halo {
+            width: 120vw;
+            height: 107vh;
+            transform: translate(-38.7%, -50%);
+        }
+        .yellow .avatar-halo {
+            width: 179vw;
+            height: 148vh;
+            transform: translate(-38.7%, -48%);
+        }
+        .orange .avatar-halo {
+            width: 195vw;
+            height: 196.9vh;
+            transform: translate(-39%, -50%);
+        }
+        .pink .avatar-halo {
+            width: 145vw;
+            height: 151vh;
+            transform: translate(-37%, -51%);
+        }
+        .activity-title {
+            position: absolute;
+            left: 45vw;
+            top: 20vh;
+            color: #FFF6ED;
+            border-radius: 30px;
+            padding: 15px 25px;
+            border: 1px solid #FFF6ED;
+            background: #FF6261;
+            text-align: center;
+            max-width: 210px;
+            font: 18px/1 'Almoni Neue DL AAA', Arial, sans-serif;
+        }
+        .red .activity-title {background: #FF6261;}
+        .green .activity-title {background: #7BCB7D;}
+        .blue .activity-title {background: #4A5BDF;}
+        .yellow .activity-title {background: #F6E66A; color: #1B1E23;}
+        .pink .activity-title {background: #ECA5F0; color: #1B1E23;}
+        .orange .activity-title {background: #FF7E4F;}
+        .activity-title.activity-1 {
+            top: 17.5vh;
+            left: 42.3vw;
+        }
+        .activity-title.activity-2 {
+            top: 27.5vh;
+            left: 65.4vw;
+        }
+        .activity-title.activity-3 {
+            top: 54vh;
+            left: 67vw;
+            transform: translate(-50%,-50%);
+        }
+        .activity-title.activity-4 {
+            top: auto;
+            bottom: 24vh;
+            left: 63vw;
+        }
+        .activity-title.activity-5 {
+            top: auto;
+            bottom: 10vh;
+            left: 41vw;
+        }
+        .red .activity-title.activity-1 {
+            top: 17.5vh;
+            left: 42.3vw;
+        }
+        .red .activity-title.activity-2 {
+            top: 27.5vh;
+            left: 65.4vw;
+        }
+        .red .activity-title.activity-3 {
+            top: 54vh;
+            left: 67vw;
+            transform: translate(-50%,-50%);
+        }
+        .red .activity-title.activity-4 {
+            top: auto;
+            bottom: 23vh;
+            left: 63vw;
+        }
+        .red .activity-title.activity-5 {
+            top: auto;
+            bottom: 10vh;
+            left: 41vw;
+        }
+        .blue .activity-title.activity-1 {
+            top: 16.5vh;
+            left: 36.3vw;
+        }
+        .blue .activity-title.activity-2 {
+            top: 27.5vh;
+            left: 61.4vw;
+        }
+        .blue .activity-title.activity-3 {
+            top: 54vh;
+            left: 67vw;
+            transform: translate(-50%,-50%);
+        }
+        .blue .activity-title.activity-4 {
+            bottom: 20vh;
+            left: 70vw;
+        }
+        .blue .activity-title.activity-5 {
+            bottom: 10vh;
+            left: 40vw;
+        }
+        .green .activity-title.activity-1 {
+            top: 15.5vh;
+            left: 40.3vw;
+        }
+        .green .activity-title.activity-2 {
+            top: 29vh;
+            left: 66.4vw;
+        }
+        .green .activity-title.activity-3 {
+            top: 50vh;
+            left: 64vw;
+            transform: translate(-50%,-50%);
+        }
+        .green .activity-title.activity-4 {
+            bottom: 22.5vh;
+            left: 62vw;
+        }
+        .green .activity-title.activity-5 {
+            bottom: 13vh;
+            left: 39vw;
+        }
+        .yellow .activity-title.activity-1 {
+            top: 14.5vh;
+            left: 40vw;
+        }
+        .yellow .activity-title.activity-2 {
+            top: 27.5vh;
+            left: 63.4vw;
+        }
+        .yellow .activity-title.activity-3 {
+            top: 53vh;
+            left: 64vw;
+            transform: translate(-50%,-50%);
+        }
+        .yellow .activity-title.activity-4 {
+            top: auto;
+            bottom: 20vh;
+            left: 65vw;
+        }
+        .yellow .activity-title.activity-5 {
+            top: auto;
+            bottom: 10vh;
+            left: 41vw;
+        }
+        .orange .activity-title.activity-1 {
+            top: 17.5vh;
+            left: 42.3vw;
+        }
+        .orange .activity-title.activity-2 {
+            top: 28.5vh;
+            left: 55.4vw;
+        }
+        .orange .activity-title.activity-3 {
+            top: 54vh;
+            left: 62vw;
+            transform: translate(-50%,-50%);
+        }
+        .orange .activity-title.activity-4 {
+            top: auto;
+            bottom: 21vh;
+            left: 67vw;
+        }
+        .orange .activity-title.activity-5 {
+            top: auto;
+            bottom: 10vh;
+            left: 48vw;
+        }
+        .pink .activity-title.activity-1 {
+            top: 12.5vh;
+            left: 37.3vw;
+        }
+        .pink .activity-title.activity-2 {
+            top: 27.5vh;
+            left: 61.4vw;
+        }
+        .pink .activity-title.activity-3 {
+            top: 52vh;
+            left: 56vw;
+            transform: translate(-50%,-50%);
+        }
+        .pink .activity-title.activity-4 {
+            top: auto;
+            bottom: 23vh;
+            left: 63vw;
+        }
+        .pink .activity-title.activity-5 {
+            top: auto;
+            bottom: 10vh;
+            left: 40vw;
+        }
+        @media all and (orientation: portrait) {
+            h1{
+                right: 32px;
+                top: 40px;
+            }
+            .avatar-image {
+                transform: translate(-24%, -50%);
+            }
+            .avatar-image img {
+                height: 56.44vh;
+                width: 79vw;
+            }
+
+            .red .avatar-image {
+                transform: translate(-24%, -50%);
+            }
+            .red .avatar-image img {
+                height: 56.44vh;
+                width: 79vw;
+            }
+
+            .blue .avatar-image {
+                transform: translate(-17%, -47%);
+            }
+            .blue .avatar-image img {
+                height: 56.44vh;
+                width: 76.5vw;
+            }
+
+            .green .avatar-image {
+                transform: translate(-24%, -47%);
+            }
+            .green .avatar-image img {
+                height: 56.44vh;
+                width: 80vw;
+            }
+
+            .yellow .avatar-image {
+                transform: translate(-17%, -50%);
+            }
+            .yellow .avatar-image img {
+                height: 52vh;
+                width: 65vw;
+            }
+
+            .orange .avatar-image {
+                transform: translate(-18%, -47%);
+            }
+            .orange .avatar-image img {
+                height: 52.44vh;
+                width: 75vw;
+            }
+
+            .pink .avatar-image {
+                transform: translate(-20%, -50%);
+            }
+            .pink .avatar-image img {
+                height: 55vh;
+                width: 72.2vw;
+            }
+
+            .avatar-halo {
+                width: 167vw;
+                height: 120vh;
+                transform: translate(-37.8%, -50%);
+            }
+            .red .avatar-halo {
+                width: 167vw;
+                height: 120vh;
+                transform: translate(-37.8%, -50%);
+            }
+            .blue .avatar-halo {
+                width: 175vw;
+                height: 109vh;
+                transform: translate(-36%, -48.5%);
+            }
+            .green .avatar-halo {
+                width: 157vw;
+                height: 120vh;
+                transform: translate(-38%, -48%);
+            }
+            .yellow .avatar-halo {
+                width: 141.5vw;
+                height: 101vh;
+                transform: translate(-35%, -50%);
+            }
+            .orange .avatar-halo {
+                width: 167vw;
+                height: 108vh;
+                transform: translate(-35%, -48%);
+            }
+            .pink .avatar-halo {
+                width: 165vw;
+                height: 106vh;
+                transform: translate(-37%, -50%);
+            }
+
+            .activity-title {
+                padding: 17px 16px;
+            }
+            .activity-title.activity-1 {
+                top: 15.5vh;
+                left: 26vw;
+            }
+            .activity-title.activity-2 {
+                top: 28.5vh;
+                left: 65.4vw;
+            }
+            .activity-title.activity-3 {
+                top: 48vh;
+                left: auto;
+                right: 5vw;
+                transform: none;
+                max-width: 30vw;
+            }
+            .activity-title.activity-4 {
+                top: auto;
+                bottom: 24vh;
+                left: 59vw;
+            }
+            .activity-title.activity-5 {
+                top: auto;
+                bottom: 10vh;
+                left: 21vw;
+            }
+
+            .red .activity-title.activity-1 {
+                top: 15.5vh;
+                left: 26vw;
+            }
+            .red .activity-title.activity-2 {
+                top: 28.5vh;
+                left: 65.4vw;
+            }
+            .red .activity-title.activity-3 {
+                top: 48vh;
+                left: auto;
+                right: 5vw;
+                transform: none;
+                max-width: 30vw;
+            }
+            .red .activity-title.activity-4 {
+                top: auto;
+                bottom: 23vh;
+                left: 59vw;
+            }
+            .red .activity-title.activity-5 {
+                top: auto;
+                bottom: 10vh;
+                left: 21vw;
+            }
+
+            .blue .activity-title.activity-1 {
+                top: 17.5vh;
+                left: 21vw;
+            }
+            .blue .activity-title.activity-2 {
+                top: 31.5vh;
+                left: 77.4vw;
+                transform: translate(-50%, 0);
+            }
+            .blue .activity-title.activity-3 {
+                top: 48vh;
+                left: auto;
+                right: 2vw;
+                transform: none;
+                max-width: 30vw;
+            }
+            .blue .activity-title.activity-4 {
+                bottom: 24vh;
+                left: 62vw;
+            }
+            .blue .activity-title.activity-5 {
+                bottom: 13.5vh;
+                left: 21vw;
+            }
+
+            .green .activity-title.activity-1 {
+                top: 16vh;
+                left: 25vw;
+            }
+            .green .activity-title.activity-2 {
+                top: 29.5vh;
+                left: 65.4vw;
+            }
+            .green .activity-title.activity-3 {
+                top: 48vh;
+                left: auto;
+                right: 2vw;
+                transform: none;
+                max-width: 30vw;
+            }
+            .green .activity-title.activity-4 {
+                top: auto;
+                bottom: 24vh;
+                left: 59vw;
+            }
+            .green .activity-title.activity-5 {
+                top: auto;
+                bottom: 12vh;
+                left: 21vw;
+            }
+
+            .yellow .activity-title.activity-1 {
+                top: 12.5vh;
+                left: 26vw;
+            }
+            .yellow .activity-title.activity-2 {
+                top: 27.5vh;
+                left: 65.4vw;
+            }
+            .yellow .activity-title.activity-3 {
+                top: 47vh;
+                right: 7vw;
+                transform: none;
+                max-width: 30vw;
+            }
+            .yellow .activity-title.activity-4 {
+                top: auto;
+                bottom: 24vh;
+                left: 60vw;
+            }
+            .yellow .activity-title.activity-5 {
+                top: auto;
+                bottom: 10vh;
+                left: 21vw;
+            }
+
+            .orange .activity-title.activity-1 {
+                top: 15.5vh;
+                left: 26vw;
+            }
+            .orange .activity-title.activity-2 {
+                top: 28.5vh;
+                left: 62.4vw;
+            }
+            .orange .activity-title.activity-3 {
+                top: 48vh;
+                left: auto;
+                right: 8vw;
+                transform: none;
+                max-width: 30vw;
+            }
+            .orange .activity-title.activity-4 {
+                top: auto;
+                bottom: 24vh;
+                left: 62vw;
+            }
+            .orange .activity-title.activity-5 {
+                top: auto;
+                bottom: 9vh;
+                left: 21vw;
+            }
+
+            .pink .activity-title.activity-1 {
+                top: 15.5vh;
+                left: 26vw;
+            }
+            .pink .activity-title.activity-2 {
+                top: 28.5vh;
+                left: 65.4vw;
+            }
+            .pink .activity-title.activity-3 {
+                top: 48vh;
+                left: 58vw;
+                right: auto;
+                transform: none;
+                max-width: 30vw;
+            }
+            .pink .activity-title.activity-4 {
+                top: auto;
+                bottom: 27vh;
+                left: 61vw;
+            }
+            .pink .activity-title.activity-5 {
+                top: auto;
+                bottom: 12vh;
+                left: 21vw;
+            }
+        }
+        @media all and (max-width: 480px) {
+            h1 {
+                right: 32px;
+                top: 20px;
+                line-height: 0.9;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper pink">
+    <h1> מרכיבי<br />ההנאה <br />שלי</h1>
+    <div class="userData">
+        <div class="avatar-image">
+            <img src="images/avatar-pink.png" alt="" class="avatar-image" />
+        </div>
+        <img src="images/avatar-halo-pink.png" alt="" class="avatar-halo" />
+        <strong class="activity-title activity-1">לשחק בקבוצה</strong>
+        <strong class="activity-title activity-2">הישגיות</strong>
+        <strong class="activity-title activity-3">לעודד את נבחרת הכדורסל של מכבי פתח תקווה</strong>
+        <strong class="activity-title activity-4">להיות בטבע</strong>
+        <strong class="activity-title activity-5">חיבוקים וליטופים</strong>
+    </div>
+</div>
+</body>
+</html>

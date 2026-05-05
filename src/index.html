@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>משחק הנאות - מרחב מהותי</title>
+    <link type="text/css" href="public/assets/css/App.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="index.tsx"></script>
+    <script>
+      function removeOutlineOnClick() {
+        var usingMouse;
+        var body = document.body;
+        var preFocus = function (event) {
+          usingMouse = (event.type === 'mousedown');
+        };
+        var addFocus = function (event) {
+          if (usingMouse)
+            event.target.classList.add('focusMouse');
+        };
+        var removeFocus = function (event) {
+          event.target.classList.remove('focusMouse');
+        };
+        var bindEvents = function () {
+          body.addEventListener('keydown', preFocus);
+          body.addEventListener('mousedown', preFocus);
+          body.addEventListener('focusin', addFocus);
+          body.addEventListener('focusout', removeFocus);
+        };
+        bindEvents();
+      }
+      removeOutlineOnClick();
+    </script>
+  </body>
+</html>

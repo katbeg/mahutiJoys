@@ -1,0 +1,175 @@
+{
+  "avatars": [
+    {
+      "color": "red",
+      "image": "public/assets/images/avatar-red.svg",
+      "image2": "public/assets/images/avatar-red-2.svg",
+      "halo": "public/assets/images/avatar-red-halo-full.svg",
+      "alt": "מעויין אדום",
+      "ariaLabel": "בחרו מעויין אדום",
+      "width": 108,
+      "height": 108,
+      "haloWidth": 845,
+      "haloHeight": 845
+    },
+    {
+      "color": "blue",
+      "image": "public/assets/images/avatar-blue.svg",
+      "image2": "public/assets/images/avatar-blue-2.svg",
+      "halo": "public/assets/images/avatar-blue-halo-full.svg",
+      "alt": "חצי עיגול כחול",
+      "ariaLabel": "בחרו חצי עיגול כחול",
+      "width": 120,
+      "height": 73,
+      "haloWidth": 978,
+      "haloHeight": 597
+    },
+    {
+      "color": "yellow",
+      "image": "public/assets/images/avatar-yellow.svg",
+      "image2": "public/assets/images/avatar-yellow-2.svg",
+      "halo": "public/assets/images/avatar-yellow-halo-full.svg",
+      "alt": "עיגול צהוב",
+      "ariaLabel": "בחרו עיגול צהוב",
+      "width": 97,
+      "height": 97,
+      "haloWidth": 770,
+      "haloHeight": 770
+    },
+    {
+      "color": "pink",
+      "image": "public/assets/images/avatar-pink.svg",
+      "image2": "public/assets/images/avatar-pink-2.svg",
+      "halo": "public/assets/images/avatar-pink-halo-full.svg",
+      "alt": "כוכב סגול",
+      "ariaLabel": "בחרו כוכב סגול",
+      "width": 101,
+      "height": 104,
+      "haloWidth": 823,
+      "haloHeight": 845
+    },
+    {
+      "color": "green",
+      "image": "public/assets/images/avatar-green.svg",
+      "image2": "public/assets/images/avatar-green-2.svg",
+      "halo": "public/assets/images/avatar-green-halo-full.svg",
+      "alt": "אליפסה ירוקה",
+      "ariaLabel": "בחרו אליפסה ירוקה",
+      "width": 128,
+      "height": 78,
+      "haloWidth": 921,
+      "haloHeight": 542
+    },
+    {
+      "color": "orange",
+      "image": "public/assets/images/avatar-orange.svg",
+      "image2": "public/assets/images/avatar-orange-2.svg",
+      "halo": "public/assets/images/avatar-orange-halo-full.svg",
+      "alt": "בוטן כתום",
+      "ariaLabel": "בחרו בוטן כתום",
+      "width": 89,
+      "height": 119,
+      "haloWidth": 733,
+      "haloHeight": 981
+    }
+  ],
+  "activities" : [
+    {
+      "title": "לשחק כדורגל",
+      "skills": ["לשחק בקבוצה ולשתף פעולה","הישגיות","להיות מחוץ לבית","להניע את הגוף"],
+      "image": "public/assets/images/activity-play-football.svg"
+    },
+    {
+      "title": "לרקוד",
+      "skills": ["להניע את הגוף","קצב ומוזיקה","להופיע מול קהל","להפעיל יצירתיות"],
+      "image": "public/assets/images/activity-dancing.svg"
+    },
+    {
+      "title": "לשחק משחקי מחשב",
+      "skills": ["תחרותיות","הרגשה של השתפרות והתקדמות","לעשות פעילות לבדי","לתכנן את המהלכים"],
+      "image": "public/assets/images/activity-pc-games.svg"
+    },
+    {
+      "title": "לצייר או לפסל",
+      "skills": ["לבטא את עצמי בדרך יצירתית","תשומת לב לפרטים","להשתמש בדמיון","ליצור דברים יפים"],
+      "image": "public/assets/images/activity-drawing.svg"
+    },
+    {
+      "title": "לנגן",
+      "skills": ["ליצור משהו ביחד עם אחרים","הנאה ממוסיקה","שליטה טכנית בכלי","להנות עם עצמי"],
+      "image": "public/assets/images/activity-music.svg"
+    },
+    {
+      "title": "להתאמן באומנות לחימה",
+      "skills": ["יכולת להיות במשמעת עצמית","שליטה בגוף שלי","יכולת הגנה עצמית","חיבור לתרבות אחרת"],
+      "image": "public/assets/images/activity-martial-arts.svg"
+    },
+    {
+      "title": "ליצור סרטונים",
+      "skills": ["להשתמש בהומור","להתפרסם","להתחבר לטרנדים","להחליט ולשלוט בעריכה ואפקטים"],
+      "image": "public/assets/images/activity-create-videos.svg"
+    },
+    {
+      "title": "לשחק בתיאטרון",
+      "skills": ["להיות במרכז העניינים, לקבל מחיאות כפיים","להרגיש איך זה להיות דמות אחרת","לאלתר","להשתמש בהומור"],
+      "image": "public/assets/images/activity-theater.svg"
+    },
+    {
+      "title": "לבשל ולאפות",
+      "skills": ["לעבוד עם הידיים","דיוק ותכנון שלבים","לשמח אחרים","להפעיל יצירתיות"],
+      "image": "public/assets/images/activity-cooking.svg"
+    },
+    {
+      "title": "לקרוא",
+      "skills": ["להפעיל את הדמיון","להכיר חיים ועולמות אחרים","סקרנות","תחושה של מעבר לזמן"],
+      "image": "public/assets/images/activity-reading.svg"
+    },
+    {
+      "title": "לטפל בבעלי חיים",
+      "skills": ["לקחת אחריות","לעשות טוב למישהו אחר","חיבוקים וליטופים","חיבור בלב"],
+      "image": "public/assets/images/activity-animals.svg"
+    },
+    {
+      "title": "טיולים",
+      "skills": ["להיות בטבע","להתמודד עם אתגרים","להכיר מקומות חדשים","הרגשה של חופש"],
+      "image": "public/assets/images/activity-traveling.svg"
+    },
+    {
+      "title": "שיחה עם חברות או חברים",
+      "skills": ["לשתף במחשבות שלי","להקשיב לאחרים","לעשות דברים ביחד","להיות אני כמו שאני"],
+      "image": "public/assets/images/activity-chatting.svg"
+    },
+    {
+      "title": "",
+      "skills": ["תחושת חופש","חיבור בלב","חשיבה עמוקה","להתמודד עם אתגרים","להפעיל יצירתיות","להכיר משהו חדש","להסתקרן ולחקור","צחוק והומור","להרגיש חלק ממשהו","להניע את הגוף"],
+      "image": "public/assets/images/activity-additional.svg",
+      "editable": true
+    }
+  ],
+  "contents" : {
+    "welcomeScreenHeading1" : "ברוכים הבאים",
+    "welcomeScreenHeading2" : "למשחק הנאות!",
+    "WelcomeScreenContent" : "להכיר את עצמי דרך מה שעושה לי טוב",
+    "introScreenHeading" : "מעגלי ההנאה שלי",
+    "introScreenContent" : "בפעילות זו נבחר ונדרג את מה שגורם לנו הנאה ואולי נגלה על עצמנו דברים חדשים",
+    "selectAvatarScreenHeading" : "בחירת אווטאר",
+    "selectAvatarScreenContent" : "בחרו את האווטאר שהכי מתאים עכשיו",
+    "rateActivityScreenHeading" : "כמה זה מהנה בשבילי?",
+    "rateActivityScreenContent1" : "כעת יופיעו על המסך פעילויות שונות. נגרור כל אחת מהן למקום שמתאים לנו. ככל שהפעילות אהובה יותר נמקם אותה קרוב יותר אל האווטאר.",
+    "rateActivityScreenContent2" : " אפשר להוסיף ולמקם גם אותה.",
+    "rateActivityScreenContent3" : "יש לך עוד פעילות אהובה שלא חשבנו עליה?",
+    "confirmActivityScreenHeading1" : "באיזה פעילות",
+    "confirmActivityScreenHeading2" : "תרצה להחליף?",
+    "confirmActivityScreenHeading3" : "כל הכבוד!",
+    "confirmActivityScreenContent1" : "הנה חמשת הפעילויות שהכי אהבת",
+    "confirmActivityScreenContent2" : "יש ללחוץ על הפעילות שנרצה להחליף",
+    "confirmActivityScreenContent3" : "אפשר לשנות את הבחירה.",
+    "finalActivitiesScreenHeading" : "ועכשיו נגלה מה גורם לנו להרגיש טוב בפעילויות שבחרנו",
+    "selectSkillScreenHeading" : "מה גורם לך הנאה ב",
+    "selectSkillScreenContent" : "אפשר לבחור מהרשימה או לכתוב משלך",
+    "finalAvatarScreenHeading1" : "שלי",
+    "finalAvatarScreenHeading2" : "ההנאה ",
+    "finalAvatarScreenHeading3" : "מרכיבי ",
+    "finalAvatarScreenHeading4" : "סיימת את הפעילות. כל הכבוד!"
+  }
+}
